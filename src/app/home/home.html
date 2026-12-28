@@ -1,22 +1,87 @@
-<h1>{{bookShopName}} 
-    <br>
-    Shop  
-</h1>
-
-<h2>Featured Books</h2>
-<div class="container">
-    <div class="books-grid">
-@for(book of books(); track $index){
-
-    <div class="book-card">
-        <img src="{{book.image}}" alt="Atomic Habits">
-        <h3 class="book-title">{{book.name}}</h3>
-        <p class="book-author">{{book.author}}</p>
-        <p class="book-author">Qty: {{book.quantity}}</p>
-        <div class="book-meta"> 
-            <span>Rs. {{book.price}}</span>  
-        </div>
+<section class="hero">
+  <div class="hero-content">
+    <span class="badge">✨ Your Digital Reading Hub</span>
+    <h1>Welcome to <span>Book Ki Dukan</span></h1>
+    <p>Explore thousands of books, discover hidden gems, and manage your reading journey in one place.</p>
+    
+    <div class="search-box">
+      <input type="text" placeholder="Search by book title, author, or genre..." />
+      <button class="search-btn">Search</button>
     </div>
-}
-</div>
-</div>
+
+    <div class="hero-actions">
+      <button class="primary-btn">Browse All Books</button>
+      <button class="secondary-btn">My Collection</button>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Books Section -->
+<section class="featured-section">
+  <div class="section-header">
+    <h2>Featured Books</h2>
+    <a href="#" class="view-all">View All →</a>
+  </div>
+
+  <div class="books-grid">
+    <!-- Book Card 1 -->
+    <div class="book-card">
+      <div class="book-cover cover-1">
+        <span class="category-tag">Fiction</span>
+      </div>
+      <div class="book-info">
+        <h3>The Silent Echo</h3>
+        <p class="author">By Sarah Ahmed</p>
+        <div class="book-footer">
+          <span class="rating">⭐ 4.8</span>
+          <button class="read-btn">Read Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Book Card 2 -->
+    <div class="book-card">
+      <div class="book-cover cover-2">
+        <span class="category-tag">Tech</span>
+      </div>
+      <div class="book-info">
+        <h3>Mastering Angular</h3>
+        <p class="author">By Bilal Khan</p>
+        <div class="book-footer">
+          <span class="rating">⭐ 4.9</span>
+          <button class="read-btn">Read Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Book Card 3 -->
+    <div class="book-card">
+      <div class="book-cover cover-3">
+        <span class="category-tag">History</span>
+      </div>
+      <div class="book-info">
+        <h3>Echoes of Time</h3>
+        <p class="author">By Ayesha Tariq</p>
+        <div class="book-footer">
+          <span class="rating">⭐ 4.6</span>
+          <button class="read-btn">Read Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Book Card 4 -->
+    <div class="book-card">
+      <div class="book-cover cover-4">
+        <span class="category-tag">Self-Help</span>
+      </div>
+      <div class="book-info">
+        <h3>Atomic Mindset</h3>
+        <p class="author">By Hamza Ali</p>
+        <div class="book-footer">
+          <span class="rating">⭐ 4.7</span>
+          <button class="read-btn">Read Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
