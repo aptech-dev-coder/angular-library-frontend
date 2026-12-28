@@ -1,0 +1,22 @@
+<h1>{{bookShopName}} 
+    <br>
+    Shop  
+</h1>
+
+<h2>Featured Books</h2>
+<div class="container">
+    <div class="books-grid">
+@for(book of books(); track $index){
+
+    <div class="book-card">
+        <img src="{{book.image}}" alt="Atomic Habits">
+        <h3 class="book-title">{{book.name}}</h3>
+        <p class="book-author">{{book.author}}</p>
+        <p class="book-author">Qty: {{book.quantity}}</p>
+        <div class="book-meta"> 
+            <span>Rs. {{book.price}}</span>  
+        </div>
+    </div>
+}
+</div>
+</div>

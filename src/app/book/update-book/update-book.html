@@ -1,0 +1,8 @@
+<form  (submit)="updateBook()" [formGroup]="bookForm">
+    <input type="text" formControlName="name" placeholder="Book Name">
+    <input type="number"  formControlName="price"  placeholder="Book price">
+    <input type="text" formControlName="author" placeholder="Book author">
+    <input type="number" formControlName="quantity" placeholder="Book quantity">
+    <input type="url" formControlName="image" placeholder="Book Image Url">
+    <button>submit</button>
+</form>

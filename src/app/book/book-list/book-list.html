@@ -1,0 +1,21 @@
+
+<div class="bilawaja">
+    <h1>create new book</h1>
+    <a routerLink="/book-create" >Create New</a>
+</div>
+<div class="books-grid">
+@for(book of books(); track $index){
+
+    <div class="book-card">
+        <img src="{{book.image}}" alt="Atomic Habits">
+        <h3 class="book-title">{{book.name}}</h3>
+        <p class="book-author">{{book.author}}</p>
+        <p class="book-author">Qty: {{book.quantity}}</p>
+        <div class="book-meta"> 
+            <span>Rs. {{book.price}}</span>  
+            <a routerLink="{{`/updateBook/${book.id}`}}" class="book-btn">update</a>
+            <button class="book-btn" (click)="deleteBook(`${book.id}`)">Delete</button>
+        </div>
+    </div>
+}
+</div>
